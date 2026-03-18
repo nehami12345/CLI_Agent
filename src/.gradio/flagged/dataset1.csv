@@ -1,0 +1,2 @@
+הוראה בשפה טבעית (Input),פקודת CLI (Output),timestamp
+איך אני בודק את כתובת ה-IP שלי?,"Error: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-inter********************************1hav. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}",2026-03-08 14:56:07.196373
